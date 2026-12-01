@@ -4,7 +4,7 @@ When creating a hyperlink using the `<a>`{.html} tag, you can provide attributes
 <a href="https://www.imperial.ac.uk" target="_blank" rel="noopener noreferrer">Visit Imperial College London</a>
 ```
 
-This link appears as [Visit Imperial College London](https://www.imperial.ac.uk){.html target="_blank" rel="noopener noreferrer"}, and clicking it will usually open the Imperial College London website in a new browser tab (or sometimes a new window, depending on browser settings).
+This link appears as "[Visit Imperial College London](https://www.imperial.ac.uk)", and clicking it will usually open the Imperial College London website in a new browser tab (or sometimes a new window, depending on browser settings).
 
 Here we have used two attributes which serve different purposes. `target="_blank"`{.html} is the attribute which causes the link to open in a new browsing context, usually a new tab. 
     
